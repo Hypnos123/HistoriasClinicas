@@ -1,0 +1,41 @@
+/* To learn more about this file see: https://angular.io/config/tsconfig. */
+{
+  "compileOnSave": false,
+  "compilerOptions": {
+    "baseUrl": "src",
+    "outDir": "./dist/out-tsc",
+    "strict": false,
+    "strictNullChecks": false,
+    "noImplicitOverride": true,
+    "noPropertyAccessFromIndexSignature": true,
+    "noImplicitReturns": true,
+    "noFallthroughCasesInSwitch": true,
+    "skipLibCheck": true,
+    "esModuleInterop": true,
+    "sourceMap": true,
+    "declaration": false,
+    "experimentalDecorators": true,
+    "moduleResolution": "node",
+    "importHelpers": true,
+    "target": "ES2022",
+    "module": "ES2022",
+    "useDefineForClassFields": false,
+    "lib": ["ES2022", "dom"],
+    "paths": {
+      "@app/*": ["app/*"],
+      "@shared/*": ["app/modules/shared/*"],
+      "@validators/*": ["app/modules/shared/validators/*"],
+      "@services/*": ["app/modules/shared/services/*"],
+      "@directives/*": ["app/modules/shared/directives/*"],
+      "@pipes/*": ["app/modules/shared/pipes/*"]
+    }
+  },
+  "include": ["src/**/*.d.ts", "src/**/*.ts"],
+  "angularCompilerOptions": {
+    "strict": false,
+    "enableI18nLegacyMessageIdFormat": false,
+    "strictInjectionParameters": false,
+    "strictInputAccessModifiers": false,
+    "strictTemplates": false
+  }
+}
